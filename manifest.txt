@@ -1,0 +1,1 @@
+{"name":"Lot Scanner","short_name":"Lot Scanner","start_url":"./","scope":"./","display":"standalone","background_color":"#04070f","theme_color":"#04070f","icons":[{"src":"icon.png","sizes":"180x180","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"}]}
